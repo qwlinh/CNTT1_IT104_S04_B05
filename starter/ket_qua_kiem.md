@@ -10,8 +10,8 @@ Trình duyệt và phiên bản: Opera và Windows 11
 | `python kiem_tra.py`: số mục đạt trên tổng số mục | 65/65 mục đạt |
 | Trình kiểm W3C: số lỗi, số cảnh báo | 0 lỗi, 0 cảnh báo |
 | Gửi thử 1, để trống mọi ô: con trỏ dừng ở ô nào | Ô Họ tên (ô bắt buộc đầu tiên) |
-| Gửi thử 2, mật khẩu gõ 7 ký tự: con trỏ dừng ở ô nào | Ô Mật khẩu yêu cầu tối thiểu 8 ký tự |
-| Gửi thử 3, điền đủ và đúng: thanh địa chỉ hiện gì sau khi bấm | Sau khi bấm thì hiện "Trang này hiện không hoạt động. Nếu sự cố vẫn tiếp diễn, hãy liên hệ với chủ sở hữu trang web" |
+| Gửi thử 2, mật khẩu gõ 7 ký tự: con trỏ dừng ở ô nào | Ô Mật khẩu |
+| Gửi thử 3, điền đủ và đúng: thanh địa chỉ hiện gì sau khi bấm | Sau khi bấm thì hiện địa chỉ trang /dat-mua' |
 | Gửi thử 4, đổi tạm `method` thành `get` rồi gửi như lần 3: thanh địa chỉ hiện gì, mật khẩu có nằm trên đó không | Thanh địa chỉ ghi tất cả thông tin mà mình nhập lên đường dẫn, mật khẩu có nằm trên đó |
 | Ngăn Accessibility: số vùng và tên vai trò từng vùng | 5 vùng: banner (header), navigation (nav), main (main), complementary (aside), contentinfo (footer) |
 | Ngăn Accessibility: tên của ô mật khẩu | Mật khẩu |
